@@ -436,6 +436,7 @@ A practical, battle-tested handbook on open-source monetization and developer si
 | OpenAI (部分开源) | 按 API token 计费 | 按量计费最知名的案例 |
 | Vercel (Next.js 开源) | 按部署用量计费 | 开源框架 + 按量托管 |
 | Planetscale | 按数据库读写量计费 | 基于 Vitess 的数据库服务 |
+| [Nexior](https://github.com/AceDataCloud/Nexior)（MIT） | 服务端生成请求通过 Ace Data Cloud API Key 使用按量计费额度 | 开源客户端和模型服务分别定价；[计费规则](https://docs.acedata.cloud/zh-Hans/pricing/overview)，项目收入未公开 |
 
 #### 落地难度
 
